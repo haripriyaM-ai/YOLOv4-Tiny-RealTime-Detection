@@ -141,4 +141,5 @@ cv2.destroyAllWindows()
 <img width="1596" height="932" alt="Screenshot 2025-11-10 233018" src="https://github.com/user-attachments/assets/e2756cce-b0d5-4124-9596-5c1994633000" />
 
 ### Result
-Real-time object detection from the laptop camera was successfully implemented using YOLOv4-Tiny. The model detected common COCO objects with an average FPS of 15 on my machine. Increasing the confidence threshold reduced false positives; using YOLOv4-Tiny increased FPS while slightly reducing accuracy
+Real-time object detection from the laptop camera was successfully implemented using YOLOv4-Tiny. The model detected common COCO objects with an average FPS of 15 on my machine. Increasing the confidence threshold reduced false positives; using YOLOv4-Tiny increased FPS while slightly reducing accuracy.
+
